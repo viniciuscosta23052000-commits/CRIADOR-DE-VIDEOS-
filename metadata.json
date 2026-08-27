@@ -1,0 +1,6 @@
+{
+  "name": "Lyric Status AI",
+  "description": "Transforme suas músicas em vídeos de letras sincronizados e minimalistas para TikTok, Reels e Status usando IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

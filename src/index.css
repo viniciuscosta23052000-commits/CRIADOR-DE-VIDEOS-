@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;600;800&family=Montserrat:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400;1,800&family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #050505;
+  color: #e0e0e0;
+}
+
+::selection {
+  background-color: #f27d26;
+  color: #000000;
+}
+
+/* Elegant custom fade-in entry transition classes */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
